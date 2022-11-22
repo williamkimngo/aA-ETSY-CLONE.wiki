@@ -1,22 +1,33 @@
 # Feature List
 
 ## 1. New account creation, login, and guest/demo login
-
-## 2. Profiles (CRUD)
-* Users will be able to view their account, create their profile, update their profile and delete their profile. 
+* New users can register new account with username, email, password. 
+* Returning users can log in their account with valid credentials. 
+* Demo Log in will be available for users to browse the application. 
+* Users who do not log in will not be able to use all features provided in the application such as adding items to cart, listing a product for sale, or leaving a review. 
 
 ## 3. Product Listings (CRUD)
-* Users can look at all products, list products to sell, edit and delete their items. 
+* Logged in users can list their products to sell
+* Logged in users can view all their listings in their account page. 
+* Logged in users can edit or delete their own products in their account page.
+* Any user can view all products or details of a specific product but only logged in users will be able to add items to shopping cart. 
 
 
 ## 4. SHOPPING CART (CRUD)
-* User can see their cart, add items to cart, update their cart, or delete items on their cart. 
+* Logged in Users can see all items in shopping cart
+* Logged in Users can add items to their shopping cart that do not belong to them. 
+* Logged in users can update quantity of items in their shopping cart as well as deleting items from their shopping cart. 
+* When the shopping cart is checked out, the cart will be emptied. 
 
 ## 5. Reviews (CRUD)
-* Users can see reviews, create reviews, update their reviews or delete their reviews. 
+* Logged in users can post a review on a product that doesn't belong to them. 
+* Logged in users can view all their reviews in the account page. 
+* Logged in users can edit or delete their reviews. 
 
 ## 6. Images (CRUD)
-*Users will be able to review images, create images for their products or review, edit image, and delete image. 
+*Logged in users can post a image for their product or for their review. 
+* logged in users can view their images by going into their specified item or review. 
+* Logged in users can edit/delete their images. 
 
 ## 7. Search (R)
 * All users can browse for products
