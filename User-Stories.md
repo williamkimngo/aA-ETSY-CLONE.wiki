@@ -29,11 +29,18 @@
     
 
 ## Products
-* As a registered user, I want to be able to post a new product listing, review my product, edit my product listing, and delete my product listing. 
+* As a registered user, I want to be able to post a new product listing
+* As a user regardless of being logged in or not, I want to be able to view all products in the homepage as well viewing details of a specific item with it's associated reviews. 
+*As a logged in user, I want to be able to view the products that I have posted in my account page. 
+* As a logged in user, I want to be able to edit my product's by clicking on an edit button on my account page. 
+* As a logged in user, I want to be able to delete my product by clicking on a delete button on my account page. 
 
 ## Shopping Cart
-* As a registered user, I want to be view the products in my cart, add products into my cart, edit my cart and delete my cart. 
- 
+* As a registered user, I want to be able to add products into my cart. When looking at a specified item, I will to be able to add the product to my cart with an Add to Cart button. 
+* As a registered user, I want to be able to edit my products in my cart by being able to add or subtract the quantity of the product in my cart. 
+* As a registered user, I want to be able to delete products in my cart with a Delete button. 
+
+
        
 
 
